@@ -7,7 +7,7 @@
 
 ## URL-адреса
 - **Production**: https://3000-i5ucv1lkhtd8mqq1jt7yv-6532622b.e2b.dev
-- **GitHub**: В процессе настройки
+- **GitHub**: https://github.com/SergChernovskiy/webapp
 - **Резервная копия**: https://page.gensparksite.com/project_backups/motionmuse-ai-complete.tar.gz
 
 ## Архитектура данных
